@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Great+Vibes&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cinzel", Georgia, serif;
+  --font-script: "Great Vibes", cursive;
+  --font-sans: "Inter", sans-serif;
+  
+  --color-gold-50: #fbf7ec;
+  --color-gold-100: #f4ebd3;
+  --color-gold-200: #e8d7aa;
+  --color-gold-300: #dbbf7e;
+  --color-gold-400: #cfa858;
+  --color-gold-500: #bf8f3c;
+  --color-gold-600: #a5742e;
+  --color-gold-700: #845724;
+  --color-gold-800: #643f1d;
+  --color-gold-900: #492e17;
+
+  --animate-spin-slow: spin 12s linear infinite;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-neutral-50 text-neutral-800 font-sans antialiased;
+  }
+}
+
+/* Custom scrollbar for modern browsers */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #fafaf9;
+}
+::-webkit-scrollbar-thumb {
+  background: #d6d3d1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a29e;
+}
+

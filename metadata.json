@@ -1,0 +1,6 @@
+{
+  "name": "Undangan Pertunangan Digital",
+  "description": "Undangan digital pertunangan yang interaktif, elegan, dan menarik dengan musik latar, galeri foto, hitung mundur, RSVP, dan buku tamu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
